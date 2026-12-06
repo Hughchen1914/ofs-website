@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>丹旎（广州）生物科技 · 工厂介绍</title>
+<meta name="description" content="丹旎（广州）生物科技有限公司工厂介绍：资质认证、生产与品控、产品与代工能力。">
+<meta property="og:title" content="丹旎（广州）生物科技 · 工厂介绍">
+<meta property="og:description" content="资质认证 · 生产与品控 · 代工能力">
+<style>
+:root{--bg:#F5F1EA;--ink:#2E2622;--muted:#8A7A6D;--line:#DFD5C8;--accent:#9C6B4A}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:var(--bg);color:var(--ink);
+ font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+
+/* 顶部信息条 */
+.bar{position:sticky;top:0;z-index:20;background:rgba(245,241,234,.92);
+ backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);
+ border-bottom:1px solid var(--line);padding:9px 16px;display:flex;align-items:center;justify-content:space-between}
+.bar .t{font-size:12.5px;letter-spacing:.14em;color:var(--accent);font-family:Georgia,serif}
+.bar .c{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+.wrap{max-width:640px;margin:0 auto;padding:0 0 96px}
+
+/* 封面 */
+.cover{padding:38px 26px 30px;text-align:center;border-bottom:1px solid var(--line)}
+.kicker{font-size:10.5px;letter-spacing:.34em;color:var(--accent);text-transform:uppercase}
+.cover h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:30px;
+ letter-spacing:.06em;margin-top:14px;line-height:1.35}
+.cover .cn{font-size:15px;letter-spacing:.3em;color:var(--muted);margin-top:10px}
+.rule{width:40px;height:1px;background:var(--accent);margin:22px auto}
+.cover .sub{font-size:13px;color:var(--muted);line-height:1.9;letter-spacing:.04em}
+.hint{margin-top:22px;font-size:12px;color:var(--accent);letter-spacing:.1em}
+.hint i{display:block;margin-top:6px;font-style:normal;color:var(--muted);font-size:11px}
+
+/* 页面 */
+.pages{padding:14px 12px 0}
+.p{position:relative;margin:0 0 12px;border-radius:3px;overflow:hidden;
+ background:#fff;box-shadow:0 2px 10px rgba(46,38,34,.09)}
+.p img{display:block;width:100%;height:auto}
+.p .no{position:absolute;right:8px;bottom:7px;font-size:10.5px;color:#fff;
+ background:rgba(46,38,34,.42);padding:1px 7px;border-radius:9px;
+ font-variant-numeric:tabular-nums;letter-spacing:.06em}
+.skel{display:block;width:100%;aspect-ratio:1075/1521;background:#EDE7DE}
+
+/* 底部固定联系条 */
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:30;
+ background:rgba(46,38,34,.96);color:#F5F1EA;backdrop-filter:blur(10px);
+ padding:11px 16px calc(11px + env(safe-area-inset-bottom));
+ display:flex;gap:10px;align-items:center;justify-content:space-between}
+.cta .who{font-size:12.5px;line-height:1.5}
+.cta .who b{font-weight:600;letter-spacing:.03em}
+.cta .who span{display:block;color:#B9ABA0;font-size:11px;margin-top:2px}
+.cta a{flex:none;background:var(--accent);color:#fff;text-decoration:none;font-size:13.5px;
+ padding:10px 16px;border-radius:20px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+
+/* 底部落款 */
+.end{padding:26px 24px 40px;text-align:center;border-top:1px solid var(--line);margin-top:6px}
+.end .m{font-family:Georgia,serif;font-size:15px;letter-spacing:.28em;color:var(--accent)}
+.end .d{font-size:11.5px;color:var(--muted);line-height:1.9;margin-top:12px}
+
+/* 放大查看 */
+.lb{position:fixed;inset:0;z-index:60;background:#141110;display:none;overflow:auto;
+ -webkit-overflow-scrolling:touch}
+.lb.on{display:block}
+.lb img{display:block;width:100%;height:auto}
+.lb .x{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;z-index:61;
+ width:38px;height:38px;border-radius:19px;background:rgba(255,255,255,.16);color:#fff;
+ display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="t">D A N N I</div>
+  <div class="c"><span id="cnt">1</span> / 17</div>
+</div>
+
+<div class="wrap">
+
+  <div class="cover">
+    <div class="kicker">Guangzhou · China</div>
+    <h1>Factory Profile</h1>
+    <div class="cn">丹旎 · 广州</div>
+    <div class="rule"></div>
+    <div class="sub">以制造，成就品牌。<br>资质认证 · 生产与品控 · 代工能力</div>
+    <div class="hint">向下滑动查看全部 17 页<i>轻点任意页面可放大</i></div>
+  </div>
+
+  <div class="pages" id="pages"></div>
+
+  <div class="end">
+    <div class="m">DANNI</div>
+    <div class="d">丹旎（广州）生物科技有限公司<br>广州市花都区新华街镜湖工业区迎春南路 6 号 A 栋 3 楼<br>证书、产能与交期以最终审核及合同为准</div>
+  </div>
+
+</div>
+
+<div class="cta">
+  <div class="who"><b>肖小姐</b><span>199 2834 4159</span></div>
+  <a href="tel:19928344159">打电话咨询</a>
+</div>
+
+<div class="lb" id="lb"><div class="x" id="x">×</div><img id="lbi" alt=""></div>
+
+<script>
+var N = 17, box = document.getElementById('pages');
+for (var i = 1; i <= N; i++) {
+  var n = (i < 10 ? '0' : '') + i;
+  var d = document.createElement('div');
+  d.className = 'p';
+  d.innerHTML = '<span class="skel"></span><img loading="lazy" alt="第' + i + '页" src="img/p' + n + '.jpg">' +
+                '<span class="no">' + i + '/' + N + '</span>';
+  box.appendChild(d);
+}
+// 懒加载后去掉骨架
+box.querySelectorAll('img').forEach(function (im) {
+  im.addEventListener('load', function () {
+    var s = im.previousElementSibling; if (s) s.remove();
+  });
+  im.addEventListener('click', function () {
+    document.getElementById('lbi').src = im.src;
+    document.getElementById('lb').classList.add('on');
+  });
+});
+document.getElementById('x').addEventListener('click', function () {
+  document.getElementById('lb').classList.remove('on');
+});
+
+// 页码跟随
+var cnt = document.getElementById('cnt'), ps = [].slice.call(box.children);
+function upd() {
+  var mid = window.innerHeight * 0.42, cur = 1;
+  ps.forEach(function (p, i) { if (p.getBoundingClientRect().top < mid) cur = i + 1; });
+  cnt.textContent = cur;
+}
+window.addEventListener('scroll', upd, { passive: true });
+upd();
+</script>
+</body>
+</html>
